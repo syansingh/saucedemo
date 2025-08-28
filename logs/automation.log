@@ -1,0 +1,128 @@
+28|08|2025  11:54:/15 AM: INFO: ====== WebDriver manager ======
+28|08|2025  11:54:/16 AM: INFO: Get LATEST geckodriver version for 142.0 firefox
+28|08|2025  11:54:/16 AM: INFO: Get LATEST geckodriver version for 142.0 firefox
+28|08|2025  11:54:/16 AM: INFO: There is no [mac64] geckodriver "v0.36.0" for browser firefox "142.0" in cache
+28|08|2025  11:54:/16 AM: INFO: Get LATEST geckodriver version for 142.0 firefox
+28|08|2025  11:54:/16 AM: INFO: Getting latest mozilla release info for v0.36.0
+28|08|2025  11:54:/17 AM: INFO: About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.36.0/geckodriver-v0.36.0-macos.tar.gz
+28|08|2025  11:54:/17 AM: INFO: Driver downloading response is 200
+28|08|2025  11:54:/17 AM: INFO: Get LATEST geckodriver version for 142.0 firefox
+28|08|2025  11:54:/18 AM: INFO: Driver has been saved in cache [/Users/syansingh/.wdm/drivers/geckodriver/mac64/v0.36.0]
+28|08|2025  11:54:/24 AM: INFO: [32m✅ Element ready: //*[@id="user-name"] (type: xpath)[0m
+28|08|2025  11:54:/24 AM: INFO: [32m✅ Sent data to element: //*[@id="user-name"] (type: xpath)[0m
+28|08|2025  11:54:/24 AM: INFO: [32m✅ Element ready: //*[@id="password"] (type: xpath)[0m
+28|08|2025  11:54:/25 AM: INFO: [32m✅ Sent data to element: //*[@id="password"] (type: xpath)[0m
+28|08|2025  11:54:/25 AM: INFO: [32m✅ Element ready: //*[@id="login-button"] (type: xpath)[0m
+28|08|2025  11:54:/25 AM: INFO: [32m✅ Clicked element: //*[@id="login-button"] (type: xpath)[0m
+28|08|2025  11:54:/25 AM: INFO: [32m✅ Login Successful[0m
+28|08|2025  11:54:/25 AM: INFO: [32m✅ Element ready: //*[@id="add-to-cart-sauce-labs-backpack"] (type: xpath)[0m
+28|08|2025  11:54:/25 AM: INFO: [32m✅ Clicked element: //*[@id="add-to-cart-sauce-labs-backpack"] (type: xpath)[0m
+28|08|2025  11:54:/25 AM: INFO: ******* Product added to card -> Success *******
+28|08|2025  11:54:/25 AM: INFO: [32m✅ Element ready: //*[@id="shopping_cart_container"]/a (type: xpath)[0m
+28|08|2025  11:54:/25 AM: INFO: [32m✅ Clicked element: //*[@id="shopping_cart_container"]/a (type: xpath)[0m
+28|08|2025  11:54:/25 AM: INFO: [32m✅ Element ready: //*[@id="checkout"] (type: xpath)[0m
+28|08|2025  11:54:/25 AM: INFO: [32m✅ Clicked element: //*[@id="checkout"] (type: xpath)[0m
+28|08|2025  11:54:/25 AM: INFO: [32m✅ Element ready: //*[@id="first-name"] (type: xpath)[0m
+28|08|2025  11:54:/26 AM: INFO: [32m✅ Sent data to element: //*[@id="first-name"] (type: xpath)[0m
+28|08|2025  11:54:/26 AM: INFO: [32m✅ Element ready: //*[@id="last-name"] (type: xpath)[0m
+28|08|2025  11:54:/26 AM: INFO: [32m✅ Sent data to element: //*[@id="last-name"] (type: xpath)[0m
+28|08|2025  11:54:/26 AM: INFO: [32m✅ Element ready: //*[@id="postal-code"] (type: xpath)[0m
+28|08|2025  11:54:/26 AM: INFO: [32m✅ Sent data to element: //*[@id="postal-code"] (type: xpath)[0m
+28|08|2025  11:54:/26 AM: INFO: [32m✅ Element ready: //*[@id="continue"] (type: xpath)[0m
+28|08|2025  11:54:/26 AM: INFO: [32m✅ Clicked element: //*[@id="continue"] (type: xpath)[0m
+28|08|2025  11:54:/26 AM: INFO: [32m✅ Element ready: //*[@id="finish"] (type: xpath)[0m
+28|08|2025  11:54:/26 AM: INFO: [32m✅ Clicked element: //*[@id="finish"] (type: xpath)[0m
+28|08|2025  11:54:/26 AM: INFO: [32m✅ Element ready: //*[@id="back-to-products"] (type: xpath)[0m
+28|08|2025  11:54:/26 AM: INFO: [32m✅ Clicked element: //*[@id="back-to-products"] (type: xpath)[0m
+28|08|2025  11:54:/26 AM: INFO: [36m✅ Shopping Passed[0m
+28|08|2025  11:54:/27 AM: INFO: ====== WebDriver manager ======
+28|08|2025  11:54:/28 AM: INFO: Get LATEST geckodriver version for 142.0 firefox
+28|08|2025  11:54:/28 AM: INFO: Get LATEST geckodriver version for 142.0 firefox
+28|08|2025  11:54:/28 AM: INFO: Driver [/Users/syansingh/.wdm/drivers/geckodriver/mac64/v0.36.0/geckodriver] found in cache
+28|08|2025  11:54:/32 AM: INFO: [32m✅ Element ready: //*[@id="user-name"] (type: xpath)[0m
+28|08|2025  11:54:/33 AM: INFO: [32m✅ Sent data to element: //*[@id="user-name"] (type: xpath)[0m
+28|08|2025  11:54:/33 AM: INFO: [32m✅ Element ready: //*[@id="password"] (type: xpath)[0m
+28|08|2025  11:54:/33 AM: INFO: [32m✅ Sent data to element: //*[@id="password"] (type: xpath)[0m
+28|08|2025  11:54:/33 AM: INFO: [32m✅ Element ready: //*[@id="login-button"] (type: xpath)[0m
+28|08|2025  11:54:/33 AM: INFO: [32m✅ Clicked element: //*[@id="login-button"] (type: xpath)[0m
+28|08|2025  11:54:/33 AM: INFO: [32m✅ Login Successful[0m
+28|08|2025  11:54:/34 AM: INFO: [32m✅ Element ready: //*[@id="add-to-cart-sauce-labs-onesie"] (type: xpath)[0m
+28|08|2025  11:54:/34 AM: INFO: [32m✅ Clicked element: //*[@id="add-to-cart-sauce-labs-onesie"] (type: xpath)[0m
+28|08|2025  11:54:/34 AM: INFO: ******* Product added to card -> Success *******
+28|08|2025  11:54:/34 AM: INFO: [32m✅ Element ready: //*[@id="shopping_cart_container"]/a (type: xpath)[0m
+28|08|2025  11:54:/34 AM: INFO: [32m✅ Clicked element: //*[@id="shopping_cart_container"]/a (type: xpath)[0m
+28|08|2025  11:54:/34 AM: INFO: [32m✅ Element ready: //*[contains(text(), "Remove")] (type: xpath)[0m
+28|08|2025  11:54:/34 AM: INFO: [32m✅ Clicked element: //*[contains(text(), "Remove")] (type: xpath)[0m
+28|08|2025  11:54:/34 AM: INFO: [36m✅ Remove Product Passed[0m
+28|08|2025  11:54:/35 AM: INFO: ====== WebDriver manager ======
+28|08|2025  11:54:/35 AM: INFO: Get LATEST geckodriver version for 142.0 firefox
+28|08|2025  11:54:/35 AM: INFO: Get LATEST geckodriver version for 142.0 firefox
+28|08|2025  11:54:/35 AM: INFO: Driver [/Users/syansingh/.wdm/drivers/geckodriver/mac64/v0.36.0/geckodriver] found in cache
+28|08|2025  11:54:/40 AM: INFO: [32m✅ Element ready: //*[@id="user-name"] (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Sent data to element: //*[@id="user-name"] (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="password"] (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Sent data to element: //*[@id="password"] (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="login-button"] (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Clicked element: //*[@id="login-button"] (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Login Successful[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="item_4_title_link"] (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Product1: item Name is visible[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="inventory_container"]/div/div[1]/div[2]/div[1]/div (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Product1: item description is visible[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="item_4_img_link"]/img (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Product1: image is visible[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="inventory_container"]/div/div[1]/div[2]/div[2]/div (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Product1: price is visible[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="add-to-cart-sauce-labs-backpack"] (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Product1: add to cart is visible[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="item_0_title_link"] (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Product2: item Name is visible[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="inventory_container"]/div/div[2]/div[2]/div[1]/div (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Product2: item description is visible[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="item_0_img_link"]/img (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Product2: image is visible[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="inventory_container"]/div/div[2]/div[2]/div[2]/div (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Product2: price is visible[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="add-to-cart-sauce-labs-bike-light"] (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Product2: add to cart is visible[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="item_1_title_link"]/div (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Product3: item Name is visible[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="inventory_container"]/div/div[3]/div[2]/div[1]/div (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Product3: item description is visible[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="item_1_img_link"]/img (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Product3: image is visible[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="inventory_container"]/div/div[3]/div[2]/div[2]/div (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Product3: price is visible[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="add-to-cart-sauce-labs-bolt-t-shirt"] (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Product3: add to cart is visible[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Element ready: //*[@id="item_5_title_link"]/div (type: xpath)[0m
+28|08|2025  11:54:/41 AM: INFO: [32m✅ Product4: item Name is visible[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Element ready: //*[@id="inventory_container"]/div/div[4]/div[2]/div[1]/div (type: xpath)[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Product4: item description is visible[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Element ready: //*[@id="item_5_img_link"]/img (type: xpath)[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Product4: image is visible[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Element ready: //*[@id="inventory_container"]/div/div[4]/div[2]/div[2]/div (type: xpath)[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Product4: price is visible[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Element ready: //*[@id="add-to-cart-sauce-labs-fleece-jacket"] (type: xpath)[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Product4: add to cart is visible[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Element ready: //*[@id="item_2_title_link"]/div (type: xpath)[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Product5: item Name is visible[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Element ready: //*[@id="inventory_container"]/div/div[5]/div[2]/div[1]/div (type: xpath)[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Product5: item description is visible[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Element ready: //*[@id="item_2_img_link"]/img (type: xpath)[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Product5: image is visible[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Element ready: //*[@id="inventory_container"]/div/div[5]/div[2]/div[2]/div (type: xpath)[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Product5: price is visible[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Element ready: //*[@id="add-to-cart-sauce-labs-onesie"] (type: xpath)[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Product5: add to cart is visible[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Element ready: //*[@id="item_3_title_link"]/div (type: xpath)[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Product6: item Name is visible[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Element ready: //*[@id="inventory_container"]/div/div[6]/div[2]/div[1]/div (type: xpath)[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Product6: item description is visible[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Element ready: //*[@id="item_3_img_link"]/img (type: xpath)[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Product6: image is visible[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Element ready: //*[@id="inventory_container"]/div/div[6]/div[2]/div[2]/div (type: xpath)[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Product6: price is visible[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Element ready: //*[@id="add-to-cart-test.allthethings()-t-shirt-(red)"] (type: xpath)[0m
+28|08|2025  11:54:/42 AM: INFO: [32m✅ Product6: add to cart is visible[0m
+28|08|2025  11:54:/42 AM: INFO: [36m✅ Product Visibility Passed[0m
